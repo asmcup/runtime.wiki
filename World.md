@@ -1,6 +1,4 @@
-# World
-
-The world consists of tiles of size 32x32. Aside from normal ground tiles,
+The game world consists of tiles of size 32x32. Aside from normal ground tiles,
 there are tiles with items, hazards, obstacles and walls/rooms.
 
 It is planned that multiple robots will be able to compete in the same world,
