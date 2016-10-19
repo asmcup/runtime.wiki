@@ -1,5 +1,3 @@
-# Virtual Machine
-
 Robots are powered by a simple virtual machine with a RISC instruction
 set for managing memory via a stack. The instruction language supports native
 operations on 8-bit integers and 32-bit floats.
