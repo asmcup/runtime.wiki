@@ -3,5 +3,6 @@
 
 You might be interested in the following pages:
 
-[[Virtual Machine]]
-[[World]]
+* [[Virtual Machine]]
+
+* [[World]]
