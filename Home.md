@@ -2,7 +2,7 @@
 ---
 Welcome to the Wiki for the Assembly Cup. This Wiki is focused on providing guides and tutorials for building or evolving robots and how to use the tools.
 
-* [[Game Mechanics]] - An explanation of the game mechanics
+* [[World]] - An explanation of the world and game mechanics
 * [Specification](https://github.com/asmcup/runtime/blob/master/SPEC.md) - A detailed breakdown of the VM opcodes and IO commands
 * [[Programming]] - How to write a program to control your robot
 * [[Genetics]] - How to evolve a program using genetic algoirthms
