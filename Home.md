@@ -1,8 +1,10 @@
-# Welcome to the runtime wiki!
+# Assembly Cup Wiki
 ---
+Welcome to the Wiki for the Assembly Cup. This Wiki is focused on providing guides and tutorials for building or evolving robots and how to use the tools.
 
-You might be interested in the following pages:
-
-* [[Virtual Machine]]
-
-* [[World]]
+* [[Game Mechanics]] - An explanation of the game mechanics
+* [Specification](https://github.com/asmcup/runtime/blob/master/SPEC.md) - A detailed breakdown of the VM opcodes and IO commands
+* [[Programming]] - How to write a program to control your robot
+* [[Genetics]] - How to evolve a program using genetic algoirthms
+* [[Sharing]] - Share robots with each other (source code or binary)
+* [[Contribute]] - How to help out with the project and get involved
