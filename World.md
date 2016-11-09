@@ -15,16 +15,16 @@ There are currently 4 levels of hazards:
 
 ## Obstacles
 
-There are currently no functional differences between the 4 types of obstacles. Only their frequency and distribution vary.
+There are four types of obstacles, two of which are only cosmetically different while the last two can be destroyed via the robot lazer.
 
 ## Walls and rooms
 
-Walls form rectangular rooms with one or more entrances. Gold can (currently) only be found in rooms
+Walls form rectangular rooms with one or more entrances. Within rooms much more gold is spawned than outside of them.
 
 ## Items
 
-Item pickup is **WIP**.
+There are two types of items:
 
-**Gold:** Points!
+ * Gold: Collect this to place higher in the competition and earn more prizes
+ * Battery: Collect these and extend the lifespan of your robot
 
-**Battery:** Recharges the internal battery. Vital to keep a bot running.
