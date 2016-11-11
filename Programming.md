@@ -100,6 +100,8 @@ Finding the place where you went wrong can be annoying, so it's best to find a w
 
 * If you want to keep track of an individual variable but have trouble locating it, consider surrounding it with `db8 #0` or similar statements in your code, which should be easy to locate in the debugger window.
 
+* As a last resort, you can attach a debugger to the actual jar (or, preferably, debug from e.g. eclipse) and trace the individual steps of the VM. You probably just wrote a `push8 var` where you meant `pushf var`, but this way you'll find out for sure. Also, while we're pretty confident we have weeded out the bugs in the compiler/VM, it's not inconceivable that we missed something, so if you do find erroneous behavior, please raise an issue!
+
 ### Saving program space:
 
 * Once you start running low on program space, consider using relative instructions where possible: `push8r`, `pop8r`, `jnzr`. These take only 1 byte instead of 2, but they only work with addresses within 31 bits of themselves (in both directions). This method (and some of the ones below) are showcased in some example bots.
