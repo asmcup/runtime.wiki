@@ -9,10 +9,10 @@ We made a Notepad++ language definition that you can use!
 It looks like [this](http://i.imgur.com/4TwuYIK.png) (indentation not included).
 
 All instructions are bold and color-coded:
-- Blue means the stack grows.  
-- Orange means the stack shrinks with this instruction.  
-- Black means the amount of elements on the stack doesn't change.  
-- Red (`io`) means "stack impact depends on the context".
+- Blue means elements are (overall) added to the stack (e.g. `push8`, `dupf`).
+- Orange means elements are (overall) removed from the stack (e.g. `popf`, `add8`).
+- Black means the amount of elements on the stack doesn't change (e.g. `jmp`, `f2b`).  
+- Red means "stack impact depends on the context" (only `io`).
 
 Note that a float on the stack isn't treated differently from a byte: For example, the `b2f` (byte to float) instruction is colored black because it takes one element off the stack and puts back another one back. It is very rare that you push/pop individual bytes of a float (or combine bytes into a float), hence the treatment.
 
