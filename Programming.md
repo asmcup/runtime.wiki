@@ -1,7 +1,7 @@
 ## Resources
 
 * To get started, you can play around with some of the example bots over at https://github.com/asmcup/bots.
-* The [SPEC.md](https://github.com/asmcup/runtime/blob/master/SPEC.md) file lists all instructions, with some examples on top.
+* The [SPEC.md](https://github.com/asmcup/runtime/blob/master/SPEC.md) file lists all instructions and IO codes, with some examples on top.
 * When in doubt, consult the actual [compiler](https://github.com/asmcup/runtime/tree/master/src/asmcup/compiler) and [VM](https://github.com/asmcup/runtime/tree/master/src/asmcup/vm) implementations.
 
 ## Notepad++ syntax highlighting
