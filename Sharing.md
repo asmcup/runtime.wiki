@@ -1,6 +1,6 @@
-## Source code
+## Sharing source code
 
-The most straightforward way to share a robot that you coded yourself is to just share the program code. This also keeps all comments, labels and other helpful things (e.g. indentation) in place, so others can better understand what your program does. http://gist.github.com/ is pretty useful for this (although you can of course just copy-paste the code).
+The most straightforward way to share a robot that you coded yourself is of course to just share the program source code. This also keeps all comments, labels and other helpful things (e.g. indentation) in place, so others can better understand what your program does. http://gist.github.com/ is pretty useful for this (although you can of course just copy-paste the code).
 
 ## Sharing ROM
 
@@ -14,6 +14,6 @@ There is only one ROM in the sandbox, and it is changed by these things:
 
 * **Load ROM...** in the **Robot** menu. This loads a binary file whose bytes directly represent the ROM. Such files can be created by **Save ROM...** (NOT IMPLEMENTED, SEE #182).
 
-* **Paste ROM** in the **Robot** menu. Use this to load a ROM created by **Copy ROM**, which is a base64-encoded string for the ROM. This is a very convenient option for sharing ROMs via e.g. text chat.
+* **Paste ROM** in the **Robot** menu. Use this to load a ROM created by **Copy ROM**, which is a base64 string encoding of the ROM. This is a very convenient option for sharing ROMs through e.g. text chat.
 
 Whatever the current ROM is in the sandbox, it can be flashed onto the robot with **Flash** (**f**) in the **Robot** menu.
