@@ -76,14 +76,14 @@ Finding the place where you went wrong can be annoying, so it's best to find a w
 
 * Once you start running low on program space, consider using relative instructions where possible: `push8r`, `pop8r`, `jnzr`. These take only 1 byte instead of 2, but they only work with addresses within 31 bits of themselves (in both directions).
 
-** For the sake of saving space, it may be useful to rearrange your code in such a way that (byte) variables are close to their usage (so you can `push8r`/`pop8r` from/to them) and that branching jumps target nearby addresses (`jnzr`). This may potentially make the code a lot harder to understand though, since the program flow may be harder to recognize.
+* * For the sake of saving space, it may be useful to rearrange your code in such a way that (byte) variables are close to their usage (so you can `push8r`/`pop8r` from/to them) and that branching jumps target nearby addresses (`jnzr`). This may potentially make the code a lot harder to understand though, since the program flow may be harder to recognize.
 
-** On this note, your loops are a great place to use `jnzr`.
+* * On this note, your loops are a great place to use `jnzr`.
 
-** A byte constant takes just as much space when used directly (`push8 #VALUE`) as if it's extracted into a (nearby) labelled memory cell (`CONSTANT_LABEL: db8 #VALUE`) and accessed via `push8r CONSTANT_LABEL`. The latter both eliminates a "magic number" and allows reusing the value. Remember, you can give the value as many names as you want (e.g. `b00001100: TWELVE: MAX_STEPS: db8 #12`)! While you have to keep them close to their usage, you're never losing anything compared to the "direct usage" way.
+* * A byte constant takes just as much space when used directly (`push8 #VALUE`) as if it's extracted into a (nearby) labelled memory cell (`CONSTANT_LABEL: db8 #VALUE`) and accessed via `push8r CONSTANT_LABEL`. The latter both eliminates a "magic number" and allows reusing the value. Remember, you can give the value as many names as you want (e.g. `b00001100: TWELVE: MAX_STEPS: db8 #12`)! While you have to keep them close to their usage, you're never losing anything compared to the "direct usage" way.
 
-** Creating a new byte variable (1 byte) near its usage with relative commands (1 byte per instruction) is likely cheaper than using one that is further away and needs absolute addressing (2 bytes per instruction).
+* * Creating a new byte variable (1 byte) near its usage with relative commands (1 byte per instruction) is likely cheaper than using one that is further away and needs absolute addressing (2 bytes per instruction).
 
-** If you want to push a float constant that is not predefined (i.e. one of the `c_f` functions) and can be approximated by a byte, using `push8` with the closest byte and then `b2f` needs only 3 bytes of code instead of 5, it does take two instructions instead of one though.
+* * If you want to push a float constant that is not predefined (i.e. one of the `c_f` functions) and can be approximated by a byte, using `push8` with the closest byte and then `b2f` needs only 3 bytes of code instead of 5, it does take two instructions instead of one though.
 
-** Also consider working in bytes where possible instead of floats to save variable size and stack space.
+* * Also consider working in bytes where possible instead of floats to save variable size and stack space.
