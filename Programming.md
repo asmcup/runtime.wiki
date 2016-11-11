@@ -89,6 +89,6 @@ Finding the place where you went wrong can be annoying, so it's best to find a w
 
 * * Creating a new byte variable (1 byte) near its usage with relative commands (1 byte per instruction) is likely cheaper than using one that is further away and needs absolute addressing (2 bytes per instruction).
 
-* * If you want to push a float constant that is not predefined (i.e. one of the `c_f` functions) and can be approximated by a byte, using `push8` with the closest byte and then `b2f` needs only 3 bytes of code instead of 5, it does take two instructions instead of one though.
+* If you want to push a float constant that is not predefined (i.e. one of the `c_f` functions) and can be approximated by a byte, using `push8` with the closest byte and then `b2f` needs only 3 bytes of code instead of 5, it does take two instructions instead of one though.
 
-* * Also consider working in bytes where possible instead of floats to save variable size and stack space.
+* Also consider working in bytes where possible instead of floats to save variable size and stack space.
