@@ -16,7 +16,7 @@ All instructions are bold and color-coded:
 
 Note that a float on the stack isn't treated differently from a byte: For example, the `b2f` (byte to float) instruction is colored black because it takes one element off the stack and puts back another one back. It is very rare that you push/pop individual bytes of a float (or combine bytes into a float), hence this treatment.
 
-The highlighting also recognizes the IO constants and valid numeric constants, as well as comments.
+The highlighting also recognizes the IO constants and valid numerals, as well as comments.
 
 ## Tips and tricks
 
