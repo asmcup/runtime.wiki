@@ -1,14 +1,14 @@
 
 ## Notepad++ syntax highlighting
 
-We made a Notepad++ language definition that you can use!
-[asmLang.xml](https://gist.github.com/MLanghof/f43b38d271f3d554eeb07a39b6410180)
+We made a Notepad++ language definition that you can use!  
+[asmLang.xml](https://gist.github.com/MLanghof/f43b38d271f3d554eeb07a39b6410180)  
 It looks like [this](http://i.imgur.com/4TwuYIK.png) (indentation not included).
 
 All instructions are bold and color-coded:
-- Blue means the stack grows.
-- Orange means the stack shrinks with this instruction.
-- Black means the amount of elements on the stack doesn't change.
+- Blue means the stack grows.  
+- Orange means the stack shrinks with this instruction.  
+- Black means the amount of elements on the stack doesn't change.  
 - Red (`io`) means "stack impact depends on the context".
 
 It also recognizes the IO constants and valid numeric constants.
