@@ -81,7 +81,7 @@ Finding the place where you went wrong can be annoying, so it's best to find a w
 
 ### Saving program space:
 
-* Once you start running low on program space, consider using relative instructions where possible: `push8r`, `pop8r`, `jnzr`. These take only 1 byte instead of 2, but they only work with addresses within 31 bits of themselves (in both directions).
+* Once you start running low on program space, consider using relative instructions where possible: `push8r`, `pop8r`, `jnzr`. These take only 1 byte instead of 2, but they only work with addresses within 31 bits of themselves (in both directions). This method (and some of the ones below) are showcased in some example bots.
 
 * * For the sake of saving space, it may be useful to rearrange your code in such a way that (byte) variables are close to their usage (so you can `push8r`/`pop8r` from/to them) and that branching jumps target nearby addresses (`jnzr`). This may potentially make the code a lot harder to understand though, since the program flow may be harder to recognize.
 
