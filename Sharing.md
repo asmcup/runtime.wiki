@@ -17,4 +17,5 @@ There is only one ROM in the sandbox, and it is changed by these things:
 * **Paste ROM** in the **Robot** menu. Use this to load a ROM created by **Copy ROM**, which is a base64 string encoding of the ROM. This is a very convenient option for sharing ROMs through e.g. text chat.
 
 Whatever the current ROM is in the sandbox, it can be flashed onto the robot with **Flash** (**f**) in the **Robot** menu.
-You can also turn it back into more readable source code by decompiling it (check the **Tools** menu in the code editor). Note that it's impossible to restore the exact original source, since e.g. any 4 bytes could represent some commands or a float constant - and as a matter of fact, they could be used as both in the same program!
+
+You can also turn the current ROM back into more readable source code by decompiling it (check the **Tools** menu in the code editor). Note that it's impossible to restore the exact original source, since e.g. any 4 bytes could represent some commands or a float constant - and as a matter of fact, they could be used as both in the same program!
