@@ -12,8 +12,9 @@ There is only one ROM in the sandbox, and it is changed by these things:
 
 * Flashing a program onto the robot, either from the code editor or from the [[Genetics]] module (**Flash Best**).
 
-* **Load ROM...** in the **Robot** menu. This loads a binary file whose bytes directly represent the ROM. Such files can be created by **Save ROM...** (NOT IMPLEMENTED, SEE #182).
+* **Load ROM...** in the **Robot** menu. This loads a binary file whose bytes directly represent the ROM. Such files can be created by **Save ROM...**.
 
 * **Paste ROM** in the **Robot** menu. Use this to load a ROM created by **Copy ROM**, which is a base64 string encoding of the ROM. This is a very convenient option for sharing ROMs through e.g. text chat.
 
 Whatever the current ROM is in the sandbox, it can be flashed onto the robot with **Flash** (**f**) in the **Robot** menu.
+You can also turn it back into more readable source code by decompiling it (check the **Tools** menu in the code editor).
