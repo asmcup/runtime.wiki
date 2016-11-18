@@ -94,6 +94,8 @@ jmp [howToReact]
 * You will probably branch and jump around a lot to create your desired program flow and decision making. **Be very aware of what the stack looks like at every jump!** If you jump back to your main loop/program start but left something on the stack, then your stack will slowly (or not so slowly) grow over time, until it spills into your program code and breaks things. Worse, if you pop too many things off the stack, your stack will "underflow" into the start of your program and quickly turn your entire memory into a mess.
 Finding the place where you went wrong can be annoying, so it's best to find a way to keep track of what you expect the stack to look like around every jump (or instruction). The Notepad++ language highlighting may help with this.
 
+* There's some example code for various ways to create function-like code over in the [bots repository](https://github.com/asmcup/bots/blob/master/custom_functions.asm).
+
 ### Debugging
 
 * You can reduce the simulation speed to 0.5 in the **World** menu, or you can pause (**p**) the simulation and advance tick by tick (**Single Tick** in the **World** menu, or **t**). Note that an overclocked robot will still execute more than one instruction per (world) tick, but you should have an easier time finding out where things went wrong.
