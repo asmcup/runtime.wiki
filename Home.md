@@ -7,5 +7,5 @@ Welcome to the Wiki for the Assembly Cup. This Wiki is focused on providing guid
 * [[Programming]] - How to write a program to control your robot
 * [[Genetics]] - How to evolve a program using a genetic algorithm
 * [[Sharing]] - Share robots with each other (source code or binary)
-* [[Evaluation]] - Quickly score your (or someone else's) robot
+* [[Evaluating]] - Quickly score your (or someone else's) robot
 * [[Contribute]] - How to help out with the project and get involved
